@@ -787,7 +787,7 @@ local function pages(W, K)
             if tex then win:drawTextureScaledAspect2(tex, dx + 6, y + 6, 40, 40, 1, 1, 1, 1) end
             if cur.headW ~= detW then cur.headW, cur.lines = detW, wrapText(cur.name, detW - 62) end
             local n = min(2, #cur.lines)
-            for i = 1, n do text(win, i == 2 and #cur.lines > 2 and fit(cur.lines[2] .. "......", detW - 62) or cur.lines[i], dx + 54, y + headH / 2 - n * (FS + 2) / 2 + (i - 1) * (FS + 2), C.accent) end
+            for i = 1, n do text(win, i == 2 and #cur.lines > 2 and fit(cur.lines[2] .. (EndLang.en and "..." or "......"), detW - 62) or cur.lines[i], dx + 54, y + headH / 2 - n * (FS + 2) / 2 + (i - 1) * (FS + 2), C.accent) end
         end
         fill()
         self.hint = tab.tip .. _L("\227\128\130\233\155\153\230\147\138\239\188\154\230\178\146\229\173\184\231\154\132\229\173\184\230\156\131\239\188\140\229\173\184\233\129\142\231\154\132\229\191\152\230\142\137\227\128\130", 1491)

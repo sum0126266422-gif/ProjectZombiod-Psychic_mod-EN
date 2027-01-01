@@ -3441,7 +3441,7 @@ false,
 "Random Power",
 "Ordinary Person",
 "System powers come only from the trainer, Awakening Scrolls never give them.",
-"B Rank and higher come only from the trainer: choose one, or draw with a ",
+"B Rank and higher come only from the trainer: choose one, or draw one with the ",
 " Awakening Scroll. New characters and scrolls found in the world never give them.",
 "Full, release",
 "Charging ",
@@ -5962,6 +5962,7 @@ add(5700, {
 " burn",
 " laceration",
 " scratch",
+"Critical chance",
 })
 EndLang.EN = T
 EndLang.use(EndLang.id)

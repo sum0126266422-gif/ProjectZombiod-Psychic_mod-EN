@@ -469,7 +469,7 @@ local function pages(W2, K)
             local v = on and on[2] or a.hi
             local key = v .. "_" .. (e and e.t or 7) .. "_" .. (e and e.s or 2) .. "_" .. w
             if a.txt.k ~= key then a.txt.k = key; a.txt.l = U.wrap(W.affixText(a.id, v, e and e.t or 7, e and e.s or 2), w - 50) end
-            for i = 1, min(2, #a.txt.l) do U.text(l, a.txt.l[i] .. (i == 2 and #a.txt.l > 2 and "......" or ""), 34, ry + 5 + U.height(FM) + (i - 1) * U.height(FS), on and U.C.text or U.C.dim) end
+            for i = 1, min(2, #a.txt.l) do U.text(l, a.txt.l[i] .. (i == 2 and #a.txt.l > 2 and (EndLang.en and "..." or "......") or ""), 34, ry + 5 + U.height(FM) + (i - 1) * U.height(FS), on and U.C.text or U.C.dim) end
         end
         al.onClick = function(a)
             if not e then return end

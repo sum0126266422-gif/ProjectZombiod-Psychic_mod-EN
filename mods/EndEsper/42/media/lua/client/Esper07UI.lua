@@ -293,7 +293,7 @@ local function drawPower(self, y, item, alt)
     U.skillBox(self, 5, y + 4, h - 9, S[a.sty] or S.force, a.g)
     local x = h + 4
     text(self, a.name, x, y + 4, ES.Tiers[a.t].c, FM)
-    local s = a.act[1] and a.act[1].name .. (a.act[2] and _L("\227\128\129", 70) .. a.act[2].name or "") .. (a.act[3] and "......" or "") or a.pas[1] and ES.statText(a.pas[1].s, 1) or ""
+    local s = a.act[1] and a.act[1].name .. (a.act[2] and _L("\227\128\129", 70) .. a.act[2].name or "") .. (a.act[3] and (EndLang.en and "..." or "......") or "") or a.pas[1] and ES.statText(a.pas[1].s, 1) or ""
     local w = self.width - x - 16
     if U.width(s) > w then while #s > 1 and U.width(s .. "...") > w do s = s:sub(1, #s - 1) end; s = s .. "..." end
     text(self, s, x, y + 6 + U.height(FM), C.dim)
