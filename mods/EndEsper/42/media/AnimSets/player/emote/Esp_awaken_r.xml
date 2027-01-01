@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animNode>
+	<m_Name>Esp_awaken_r</m_Name>
+	<m_AnimName>Bob_Esp_awaken_r</m_AnimName>
+	<m_Looped>false</m_Looped>
+	<m_BlendTime>0.05</m_BlendTime>
+	<m_BlendOutTime>0.26</m_BlendOutTime>
+	<m_EarlyTransitionOut>true</m_EarlyTransitionOut>
+	<m_SpeedScale>EspSpeed</m_SpeedScale>
+	<m_SyncTrackingEnabled>false</m_SyncTrackingEnabled>
+	<m_Conditions x_name="cc9ee9f7-d7de-4a3f-ab86-3e4ef09f3798">
+		<m_Name>emote</m_Name>
+		<m_Type>STRING</m_Type>
+		<m_Value>Esp_awaken_r</m_Value>
+	</m_Conditions>
+	<m_Conditions x_name="be7ea183-8c27-4215-ab6a-bf10b745720e">
+		<m_Name>EspUpper</m_Name>
+		<m_Type>BOOL</m_Type>
+		<m_Value>false</m_Value>
+	</m_Conditions>
+	<m_Events x_name="c9a85287-cf21-4e2b-a040-11aadeace9bc">
+		<m_EventName>EmoteFinishing</m_EventName>
+		<m_Time>End</m_Time>
+		<m_ParameterValue></m_ParameterValue>
+	</m_Events>
+	<m_SubStateBoneWeights>
+		<boneName>Dummy01</boneName>
+	</m_SubStateBoneWeights>
+</animNode>

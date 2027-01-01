@@ -1,0 +1,203 @@
+module Base
+{
+    item EsperPotionF
+    {
+        DisplayCategory = EsperPotion,
+        ItemType = base:normal,
+        Weight = 0.2,
+        Icon = EsperPotionF,
+        StaticModel = EsperPotionF,
+        WorldStaticModel = EsperPotionF,
+    }
+    model EsperPotionF
+    {
+        mesh = WorldItems/EsperPotionF,
+        texture = WorldItems/EsperPotionF,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+    item EsperPotionE
+    {
+        DisplayCategory = EsperPotion,
+        ItemType = base:normal,
+        Weight = 0.2,
+        Icon = EsperPotionE,
+        StaticModel = EsperPotionE,
+        WorldStaticModel = EsperPotionE,
+    }
+    model EsperPotionE
+    {
+        mesh = WorldItems/EsperPotionE,
+        texture = WorldItems/EsperPotionE,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+    item EsperPotionD
+    {
+        DisplayCategory = EsperPotion,
+        ItemType = base:normal,
+        Weight = 0.25,
+        Icon = EsperPotionD,
+        StaticModel = EsperPotionD,
+        WorldStaticModel = EsperPotionD,
+    }
+    model EsperPotionD
+    {
+        mesh = WorldItems/EsperPotionD,
+        texture = WorldItems/EsperPotionD,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+    item EsperPotionC
+    {
+        DisplayCategory = EsperPotion,
+        ItemType = base:normal,
+        Weight = 0.3,
+        Icon = EsperPotionC,
+        StaticModel = EsperPotionC,
+        WorldStaticModel = EsperPotionC,
+    }
+    model EsperPotionC
+    {
+        mesh = WorldItems/EsperPotionC,
+        texture = WorldItems/EsperPotionC,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+    item EsperPotionB
+    {
+        DisplayCategory = EsperPotion,
+        ItemType = base:normal,
+        Weight = 0.3,
+        Icon = EsperPotionB,
+        StaticModel = EsperPotionB,
+        WorldStaticModel = EsperPotionB,
+    }
+    model EsperPotionB
+    {
+        mesh = WorldItems/EsperPotionB,
+        texture = WorldItems/EsperPotionB,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+    item EsperPotionA
+    {
+        DisplayCategory = EsperPotion,
+        ItemType = base:normal,
+        Weight = 0.35,
+        Icon = EsperPotionA,
+        StaticModel = EsperPotionA,
+        WorldStaticModel = EsperPotionA,
+    }
+    model EsperPotionA
+    {
+        mesh = WorldItems/EsperPotionA,
+        texture = WorldItems/EsperPotionA,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+    item EsperPotionS
+    {
+        DisplayCategory = EsperPotion,
+        ItemType = base:normal,
+        Weight = 0.35,
+        Icon = EsperPotionS,
+        StaticModel = EsperPotionS,
+        WorldStaticModel = EsperPotionS,
+    }
+    model EsperPotionS
+    {
+        mesh = WorldItems/EsperPotionS,
+        texture = WorldItems/EsperPotionS,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+    item EsperPotionN
+    {
+        DisplayCategory = EsperPotion,
+        ItemType = base:normal,
+        Weight = 0.35,
+        Icon = EsperPotionN,
+        StaticModel = EsperPotionN,
+        WorldStaticModel = EsperPotionN,
+    }
+    model EsperPotionN
+    {
+        mesh = WorldItems/EsperPotionN,
+        texture = WorldItems/EsperPotionN,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+    item EsperPotionL
+    {
+        DisplayCategory = EsperPotion,
+        ItemType = base:normal,
+        Weight = 0.35,
+        Icon = EsperPotionL,
+        StaticModel = EsperPotionL,
+        WorldStaticModel = EsperPotionL,
+    }
+    model EsperPotionL
+    {
+        mesh = WorldItems/EsperPotionL,
+        texture = WorldItems/EsperPotionL,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+    item EsperPotionG
+    {
+        DisplayCategory = EsperPotion,
+        ItemType = base:normal,
+        Weight = 0.3,
+        Icon = EsperPotionG,
+        StaticModel = EsperPotionG,
+        WorldStaticModel = EsperPotionG,
+    }
+    model EsperPotionG
+    {
+        mesh = WorldItems/EsperPotionG,
+        texture = WorldItems/EsperPotionG,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animNode>
+	<m_Name>Esp_push1L_up</m_Name>
+	<m_AnimName>Bob_Esp_push1L</m_AnimName>
+	<m_Looped>false</m_Looped>
+	<m_BlendTime>0.12</m_BlendTime>
+	<m_BlendOutTime>0.26</m_BlendOutTime>
+	<m_EarlyTransitionOut>true</m_EarlyTransitionOut>
+	<m_SpeedScale>EspSpeed</m_SpeedScale>
+	<m_SyncTrackingEnabled>false</m_SyncTrackingEnabled>
+	<m_Conditions x_name="6a64c5a7-3876-4495-a15b-15b440c883b2">
+		<m_Name>emote</m_Name>
+		<m_Type>STRING</m_Type>
+		<m_Value>Esp_push1L</m_Value>
+	</m_Conditions>
+	<m_Conditions x_name="09795f4d-4355-432b-ae2e-596030d63182">
+		<m_Name>EspUpper</m_Name>
+		<m_Type>BOOL</m_Type>
+		<m_Value>true</m_Value>
+	</m_Conditions>
+	<m_Events x_name="b33bd575-74ef-49b5-a1b0-d686dc35c260">
+		<m_EventName>EmoteFinishing</m_EventName>
+		<m_Time>End</m_Time>
+		<m_ParameterValue></m_ParameterValue>
+	</m_Events>
+	<m_SubStateBoneWeights>
+		<boneName>Bip01_Spine</boneName>
+		<weight>0.45</weight>
+		<includeDescendants>false</includeDescendants>
+	</m_SubStateBoneWeights>
+	<m_SubStateBoneWeights>
+		<boneName>Bip01_Spine1</boneName>
+		<weight>0.80</weight>
+		<includeDescendants>false</includeDescendants>
+	</m_SubStateBoneWeights>
+	<m_SubStateBoneWeights>
+		<boneName>Bip01_Neck</boneName>
+		<includeDescendants>false</includeDescendants>
+	</m_SubStateBoneWeights>
+	<m_SubStateBoneWeights>
+		<boneName>Bip01_Head</boneName>
+		<weight>0.80</weight>
+	</m_SubStateBoneWeights>
+	<m_SubStateBoneWeights>
+		<boneName>Bip01_L_Clavicle</boneName>
+	</m_SubStateBoneWeights>
+	<m_SubStateBoneWeights>
+		<boneName>Bip01_BackPack</boneName>
+	</m_SubStateBoneWeights>
+	<m_SubStateBoneWeights>
+		<boneName>Bip01_Prop2</boneName>
+		<includeDescendants>false</includeDescendants>
+	</m_SubStateBoneWeights>
+</animNode>

@@ -1,0 +1,403 @@
+module Base
+{
+    item EsperScrollAF
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollAF,
+        StaticModel = EsperScrollAF,
+        WorldStaticModel = EsperScrollAF,
+    }
+    model EsperScrollAF
+    {
+        mesh = WorldItems/EsperScrollAF,
+        texture = WorldItems/EsperScrollAF,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollAE
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollAE,
+        StaticModel = EsperScrollAE,
+        WorldStaticModel = EsperScrollAE,
+    }
+    model EsperScrollAE
+    {
+        mesh = WorldItems/EsperScrollAE,
+        texture = WorldItems/EsperScrollAE,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollAD
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollAD,
+        StaticModel = EsperScrollAD,
+        WorldStaticModel = EsperScrollAD,
+    }
+    model EsperScrollAD
+    {
+        mesh = WorldItems/EsperScrollAD,
+        texture = WorldItems/EsperScrollAD,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollAC
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollAC,
+        StaticModel = EsperScrollAC,
+        WorldStaticModel = EsperScrollAC,
+    }
+    model EsperScrollAC
+    {
+        mesh = WorldItems/EsperScrollAC,
+        texture = WorldItems/EsperScrollAC,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollAB
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollAB,
+        StaticModel = EsperScrollAB,
+        WorldStaticModel = EsperScrollAB,
+    }
+    model EsperScrollAB
+    {
+        mesh = WorldItems/EsperScrollAB,
+        texture = WorldItems/EsperScrollAB,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollAA
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollAA,
+        StaticModel = EsperScrollAA,
+        WorldStaticModel = EsperScrollAA,
+    }
+    model EsperScrollAA
+    {
+        mesh = WorldItems/EsperScrollAA,
+        texture = WorldItems/EsperScrollAA,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollAS
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollAS,
+        StaticModel = EsperScrollAS,
+        WorldStaticModel = EsperScrollAS,
+    }
+    model EsperScrollAS
+    {
+        mesh = WorldItems/EsperScrollAS,
+        texture = WorldItems/EsperScrollAS,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollAN
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollAN,
+        StaticModel = EsperScrollAN,
+        WorldStaticModel = EsperScrollAN,
+    }
+    model EsperScrollAN
+    {
+        mesh = WorldItems/EsperScrollAN,
+        texture = WorldItems/EsperScrollAN,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollAL
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollAL,
+        StaticModel = EsperScrollAL,
+        WorldStaticModel = EsperScrollAL,
+    }
+    model EsperScrollAL
+    {
+        mesh = WorldItems/EsperScrollAL,
+        texture = WorldItems/EsperScrollAL,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollAG
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollAG,
+        StaticModel = EsperScrollAG,
+        WorldStaticModel = EsperScrollAG,
+    }
+    model EsperScrollAG
+    {
+        mesh = WorldItems/EsperScrollAG,
+        texture = WorldItems/EsperScrollAG,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollWF
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollWF,
+        StaticModel = EsperScrollWF,
+        WorldStaticModel = EsperScrollWF,
+    }
+    model EsperScrollWF
+    {
+        mesh = WorldItems/EsperScrollWF,
+        texture = WorldItems/EsperScrollWF,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollWE
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollWE,
+        StaticModel = EsperScrollWE,
+        WorldStaticModel = EsperScrollWE,
+    }
+    model EsperScrollWE
+    {
+        mesh = WorldItems/EsperScrollWE,
+        texture = WorldItems/EsperScrollWE,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollWD
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollWD,
+        StaticModel = EsperScrollWD,
+        WorldStaticModel = EsperScrollWD,
+    }
+    model EsperScrollWD
+    {
+        mesh = WorldItems/EsperScrollWD,
+        texture = WorldItems/EsperScrollWD,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollWC
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollWC,
+        StaticModel = EsperScrollWC,
+        WorldStaticModel = EsperScrollWC,
+    }
+    model EsperScrollWC
+    {
+        mesh = WorldItems/EsperScrollWC,
+        texture = WorldItems/EsperScrollWC,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollWB
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollWB,
+        StaticModel = EsperScrollWB,
+        WorldStaticModel = EsperScrollWB,
+    }
+    model EsperScrollWB
+    {
+        mesh = WorldItems/EsperScrollWB,
+        texture = WorldItems/EsperScrollWB,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollWA
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollWA,
+        StaticModel = EsperScrollWA,
+        WorldStaticModel = EsperScrollWA,
+    }
+    model EsperScrollWA
+    {
+        mesh = WorldItems/EsperScrollWA,
+        texture = WorldItems/EsperScrollWA,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollWS
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollWS,
+        StaticModel = EsperScrollWS,
+        WorldStaticModel = EsperScrollWS,
+    }
+    model EsperScrollWS
+    {
+        mesh = WorldItems/EsperScrollWS,
+        texture = WorldItems/EsperScrollWS,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollWN
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollWN,
+        StaticModel = EsperScrollWN,
+        WorldStaticModel = EsperScrollWN,
+    }
+    model EsperScrollWN
+    {
+        mesh = WorldItems/EsperScrollWN,
+        texture = WorldItems/EsperScrollWN,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollWL
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollWL,
+        StaticModel = EsperScrollWL,
+        WorldStaticModel = EsperScrollWL,
+    }
+    model EsperScrollWL
+    {
+        mesh = WorldItems/EsperScrollWL,
+        texture = WorldItems/EsperScrollWL,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+    item EsperScrollWG
+    {
+        DisplayCategory = EsperScroll,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = EsperScrollWG,
+        StaticModel = EsperScrollWG,
+        WorldStaticModel = EsperScrollWG,
+    }
+    model EsperScrollWG
+    {
+        mesh = WorldItems/EsperScrollWG,
+        texture = WorldItems/EsperScrollWG,
+        scale = 1.0,
+        attachment world
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 90.0 0.0 0.0,
+        }
+    }
+}

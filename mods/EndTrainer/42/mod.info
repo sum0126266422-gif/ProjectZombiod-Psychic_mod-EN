@@ -1,0 +1,9 @@
+name=Trainer (End key)
+id=EndTrainer
+poster=poster.png
+icon=icon.png
+author=End
+category=framework
+description=Opens with End. Change items, character, teammates, vehicles, buildings, weather, skills, teleport and more; weapons with ranks, potions and scrolls of every rank come from here too. The three mods belong together, ticking one ticks them all. In multiplayer only the server owner can use it, and End asks for a key first; single player needs no key.
+require=\EndTrainerBar,\EndEsper
+modversion=1.4

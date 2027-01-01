@@ -1,0 +1,9 @@
+name=Esper Powers
+id=EndEsper
+poster=poster.png
+icon=icon.png
+author=End
+category=gameplay
+description=363 powers with 754 active skills in the ranks F, E, D, C, B, A, S, EX, Legendary, Divine and System. New characters can start with a power of F to C Rank; F Rank Awakening Scrolls, F Rank Enhancement Potions and Cleansing Scrolls can be found very rarely, everything higher comes only from the trainer. Skills break walls, furniture, trees and cars, and the pieces fall and collapse with real physics. Hold Z, T, G or Y to charge and release to cast, a short tap is still the game's own function; press ; (right of L) for descriptions and settings. The three mods belong together, ticking one ticks them all. In multiplayer only the server owner can pick powers directly, potions and scrolls work for everybody; skills hurt other players, and a time stop freezes them too.
+require=\EndTrainerBar
+modversion=3.4

@@ -1,0 +1,2005 @@
+module Base
+{
+    sound Esper_arrow
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_arrow.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.45,
+        }
+    }
+    sound Esper_bell
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_bell.wav,
+            distanceMin = 8,
+            distanceMax = 40,
+            volume = 0.55,
+        }
+    }
+    sound Esper_bigboom
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_bigboom.wav,
+            distanceMin = 8,
+            distanceMax = 40,
+            volume = 0.7,
+        }
+    }
+    sound Esper_blood
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_blood.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_boom
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_boom.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_buff
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_buff.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_burst
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_burst.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.55,
+        }
+    }
+    sound Esper_cast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_cast.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.42,
+        }
+    }
+    sound Esper_chains
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_chains.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.45,
+        }
+    }
+    sound Esper_charge
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_charge.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_crumble
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_crumble.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.62,
+        }
+    }
+    sound Esper_dark
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_dark.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_deep
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_deep.wav,
+            distanceMin = 8,
+            distanceMax = 40,
+            volume = 0.75,
+        }
+    }
+    sound Esper_dice
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_dice.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.5,
+        }
+    }
+    sound Esper_drain
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_drain.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.5,
+        }
+    }
+    sound Esper_fire
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_fire.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_flame
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_flame.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_freeze
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_freeze.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.5,
+        }
+    }
+    sound Esper_ghost
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_ghost.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.42,
+        }
+    }
+    sound Esper_heal
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_heal.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_heart
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_heart.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.6,
+        }
+    }
+    sound Esper_hole
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_hole.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_holy
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_holy.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_ice
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_ice.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_icebreak
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_icebreak.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_impact
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_impact.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_laser
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_laser.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_machine
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_machine.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.45,
+        }
+    }
+    sound Esper_mind
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_mind.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_pick
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_pick.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_poison
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_poison.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_portal
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_portal.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_quake
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_quake.wav,
+            distanceMin = 8,
+            distanceMax = 40,
+            volume = 0.7,
+        }
+    }
+    sound Esper_rankup
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_rankup.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_roar
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_roar.wav,
+            distanceMin = 8,
+            distanceMax = 40,
+            volume = 0.62,
+        }
+    }
+    sound Esper_rock
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_rock.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_rule
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_rule.wav,
+            distanceMin = 8,
+            distanceMax = 40,
+            volume = 0.7,
+        }
+    }
+    sound Esper_sever
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_sever.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.5,
+        }
+    }
+    sound Esper_shield
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_shield.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_slash
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_slash.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_sonic
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_sonic.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_sparkle
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_sparkle.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.32,
+        }
+    }
+    sound Esper_summon
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_summon.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.5,
+        }
+    }
+    sound Esper_swords
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_swords.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_system
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_system.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_thunder
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_thunder.wav,
+            distanceMin = 8,
+            distanceMax = 40,
+            volume = 0.7,
+        }
+    }
+    sound Esper_tick
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_tick.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.55,
+        }
+    }
+    sound Esper_timego
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_timego.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_timestop
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_timestop.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_tornado
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_tornado.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_tsunami
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_tsunami.wav,
+            distanceMin = 8,
+            distanceMax = 40,
+            volume = 0.68,
+        }
+    }
+    sound Esper_water
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_water.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_whoosh
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_whoosh.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.5,
+        }
+    }
+    sound Esper_wind
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_wind.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_wings
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_wings.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.5,
+        }
+    }
+    sound Esper_zap
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_zap.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.7,
+        }
+    }
+    sound Esper_train
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_train.wav,
+            distanceMin = 14,
+            distanceMax = 60,
+            volume = 0.7,
+        }
+    }
+    sound Esper_gong
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_gong.wav,
+            distanceMin = 14,
+            distanceMax = 60,
+            volume = 0.7,
+        }
+    }
+    sound Esper_caw
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_caw.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.5,
+        }
+    }
+    sound Esper_glass
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_glass.wav,
+            distanceMin = 8,
+            distanceMax = 40,
+            volume = 0.55,
+        }
+    }
+    sound Esper_glitch
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_glitch.wav,
+            distanceMin = 5,
+            distanceMax = 24,
+            volume = 0.32,
+        }
+    }
+    sound Esper_ding
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_ding.wav,
+            distanceMin = 5,
+            distanceMax = 24,
+            volume = 0.4,
+        }
+    }
+    sound Esper_type
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_type.wav,
+            distanceMin = 4,
+            distanceMax = 16,
+            volume = 0.4,
+        }
+    }
+    sound Esper_bsod
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_bsod.wav,
+            distanceMin = 8,
+            distanceMax = 40,
+            volume = 0.4,
+        }
+    }
+    sound Esper_jet
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_jet.wav,
+            distanceMin = 16,
+            distanceMax = 70,
+            volume = 0.65,
+        }
+    }
+    sound Esper_whistle
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_whistle.wav,
+            distanceMin = 10,
+            distanceMax = 46,
+            volume = 0.4,
+        }
+    }
+    sound Esper_nuke
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_nuke.wav,
+            distanceMin = 24,
+            distanceMax = 120,
+            volume = 0.85,
+        }
+    }
+    sound Esper_koto
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_koto.wav,
+            distanceMin = 8,
+            distanceMax = 32,
+            volume = 0.45,
+        }
+    }
+    sound Esper_paper
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_paper.wav,
+            distanceMin = 5,
+            distanceMax = 22,
+            volume = 0.45,
+        }
+    }
+    sound Esper_potion
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_potion.wav,
+            distanceMin = 6,
+            distanceMax = 28,
+            volume = 0.55,
+        }
+    }
+    sound Esper_gulp
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_gulp.wav,
+            distanceMin = 3,
+            distanceMax = 12,
+            volume = 0.5,
+        }
+    }
+    sound Esper_pop
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_pop.wav,
+            distanceMin = 4,
+            distanceMax = 20,
+            volume = 0.45,
+        }
+    }
+    sound Esper_bubble
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_bubble.wav,
+            distanceMin = 5,
+            distanceMax = 24,
+            volume = 0.45,
+        }
+    }
+    sound Esper_kick
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_kick.wav,
+            distanceMin = 6,
+            distanceMax = 28,
+            volume = 0.55,
+        }
+    }
+    sound Esper_tower
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_tower.wav,
+            distanceMin = 14,
+            distanceMax = 60,
+            volume = 0.65,
+        }
+    }
+    sound Esper_chess
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_chess.wav,
+            distanceMin = 10,
+            distanceMax = 44,
+            volume = 0.6,
+        }
+    }
+    sound Esper_howl
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_howl.wav,
+            distanceMin = 14,
+            distanceMax = 60,
+            volume = 0.5,
+        }
+    }
+    sound Esper_web
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_web.wav,
+            distanceMin = 5,
+            distanceMax = 22,
+            volume = 0.45,
+        }
+    }
+    sound Esper_ink
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_ink.wav,
+            distanceMin = 5,
+            distanceMax = 24,
+            volume = 0.45,
+        }
+    }
+    sound Esper_eye
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_eye.wav,
+            distanceMin = 12,
+            distanceMax = 50,
+            volume = 0.6,
+        }
+    }
+    sound Esper_pause
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_pause.wav,
+            distanceMin = 8,
+            distanceMax = 30,
+            volume = 0.55,
+        }
+    }
+    sound Esper_play
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_play.wav,
+            distanceMin = 8,
+            distanceMax = 30,
+            volume = 0.55,
+        }
+    }
+    sound Esper_trash
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_trash.wav,
+            distanceMin = 5,
+            distanceMax = 24,
+            volume = 0.5,
+        }
+    }
+    sound Esper_undo
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_undo.wav,
+            distanceMin = 6,
+            distanceMax = 26,
+            volume = 0.45,
+        }
+    }
+    sound Esper_firework
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_firework.wav,
+            distanceMin = 14,
+            distanceMax = 60,
+            volume = 0.55,
+        }
+    }
+    sound Esper_slam
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_slam.wav,
+            distanceMin = 12,
+            distanceMax = 56,
+            volume = 0.7,
+        }
+    }
+    sound Esper_tick1
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_tick1.wav,
+            distanceMin = 8,
+            distanceMax = 30,
+            volume = 0.62,
+        }
+    }
+    sound Esper_tock1
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_tock1.wav,
+            distanceMin = 8,
+            distanceMax = 30,
+            volume = 0.62,
+        }
+    }
+    sound Esper_timehum
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_timehum.wav,
+            distanceMin = 8,
+            distanceMax = 30,
+            volume = 0.42,
+        }
+    }
+    sound Esper_riser
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_riser.wav,
+            distanceMin = 10,
+            distanceMax = 40,
+            volume = 0.42,
+        }
+    }
+    sound Esper_braam
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_braam.wav,
+            distanceMin = 20,
+            distanceMax = 70,
+            volume = 0.62,
+        }
+    }
+    sound Esper_subdrop
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_subdrop.wav,
+            distanceMin = 14,
+            distanceMax = 60,
+            volume = 0.6,
+        }
+    }
+    sound Esper_heart
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_heart.wav,
+            distanceMin = 8,
+            distanceMax = 30,
+            volume = 0.55,
+        }
+    }
+    sound Esper_slowin
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_slowin.wav,
+            distanceMin = 8,
+            distanceMax = 30,
+            volume = 0.38,
+        }
+    }
+    sound Esper_iai
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_iai.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.5,
+        }
+    }
+    sound Esper_sheath
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_sheath.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.55,
+        }
+    }
+    sound Esper_judgecut
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_judgecut.wav,
+            distanceMin = 10,
+            distanceMax = 44,
+            volume = 0.5,
+        }
+    }
+    sound Esper_shatter
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_shatter.wav,
+            distanceMin = 14,
+            distanceMax = 60,
+            volume = 0.62,
+        }
+    }
+    sound Esper_punches
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_punches.wav,
+            distanceMin = 10,
+            distanceMax = 40,
+            volume = 0.55,
+        }
+    }
+    sound Esper_blackflash
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_blackflash.wav,
+            distanceMin = 16,
+            distanceMax = 66,
+            volume = 0.68,
+        }
+    }
+    sound Esper_stepcut
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_stepcut.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.5,
+        }
+    }
+    sound Esper_rising
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_rising.wav,
+            distanceMin = 14,
+            distanceMax = 56,
+            volume = 0.62,
+        }
+    }
+    sound Esper_aircrack
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_aircrack.wav,
+            distanceMin = 14,
+            distanceMax = 60,
+            volume = 0.62,
+        }
+    }
+    sound Esper_wings
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_wings.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.55,
+        }
+    }
+    sound Esper_wingbeat
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_wingbeat.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.52,
+        }
+    }
+    sound Esper_avatar
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_avatar.wav,
+            distanceMin = 18,
+            distanceMax = 70,
+            volume = 0.66,
+        }
+    }
+    sound Esper_armor
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_armor.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.5,
+        }
+    }
+    sound Esper_glacier
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_glacier.wav,
+            distanceMin = 14,
+            distanceMax = 56,
+            volume = 0.62,
+        }
+    }
+    sound Esper_volcano
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_volcano.wav,
+            distanceMin = 24,
+            distanceMax = 100,
+            volume = 0.8,
+        }
+    }
+    sound Esper_worldtree
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_worldtree.wav,
+            distanceMin = 14,
+            distanceMax = 56,
+            volume = 0.62,
+        }
+    }
+    sound Esper_constell
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_constell.wav,
+            distanceMin = 12,
+            distanceMax = 48,
+            volume = 0.5,
+        }
+    }
+    sound Esper_starhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_starhit.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.42,
+        }
+    }
+    sound Esper_asteroid
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_asteroid.wav,
+            distanceMin = 24,
+            distanceMax = 100,
+            volume = 0.75,
+        }
+    }
+    sound Esper_cubes
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_cubes.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.5,
+        }
+    }
+    sound Esper_cubepop
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_cubepop.wav,
+            distanceMin = 6,
+            distanceMax = 28,
+            volume = 0.42,
+        }
+    }
+    sound Esper_lasergrid
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_lasergrid.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.48,
+        }
+    }
+    sound Esper_lasersweep
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_lasersweep.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.46,
+        }
+    }
+    sound Esper_chainsnap
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_chainsnap.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.45,
+        }
+    }
+    sound Esper_orchestra
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_orchestra.wav,
+            distanceMin = 18,
+            distanceMax = 70,
+            volume = 0.72,
+        }
+    }
+    sound Esper_orchestra2
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_orchestra2.wav,
+            distanceMin = 18,
+            distanceMax = 70,
+            volume = 0.72,
+        }
+    }
+    sound Esper_swordriver
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_swordriver.wav,
+            distanceMin = 8,
+            distanceMax = 38,
+            volume = 0.48,
+        }
+    }
+    sound Esper_spiritcharge
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_spiritcharge.wav,
+            distanceMin = 14,
+            distanceMax = 56,
+            volume = 0.6,
+        }
+    }
+    sound Esper_spiritthrow
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_spiritthrow.wav,
+            distanceMin = 10,
+            distanceMax = 44,
+            volume = 0.55,
+        }
+    }
+    sound Esper_shieldthrow
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_shieldthrow.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.48,
+        }
+    }
+    sound Esper_boomerang
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_boomerang.wav,
+            distanceMin = 6,
+            distanceMax = 28,
+            volume = 0.42,
+        }
+    }
+    sound Esper_hammerhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_hammerhit.wav,
+            distanceMin = 12,
+            distanceMax = 52,
+            volume = 0.62,
+        }
+    }
+    sound Esper_ricochet
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_ricochet.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.42,
+        }
+    }
+    sound Esper_catch
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_catch.wav,
+            distanceMin = 5,
+            distanceMax = 20,
+            volume = 0.45,
+        }
+    }
+    sound Esper_spinwhoosh
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_spinwhoosh.wav,
+            distanceMin = 4,
+            distanceMax = 20,
+            volume = 0.3,
+        }
+    }
+    sound Esper_coinflip
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_coinflip.wav,
+            distanceMin = 4,
+            distanceMax = 18,
+            volume = 0.45,
+        }
+    }
+    sound Esper_railgun
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_railgun.wav,
+            distanceMin = 24,
+            distanceMax = 100,
+            volume = 0.8,
+        }
+    }
+    sound Esper_impale
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_impale.wav,
+            distanceMin = 10,
+            distanceMax = 42,
+            volume = 0.58,
+        }
+    }
+    sound Esper_impalehit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_impalehit.wav,
+            distanceMin = 5,
+            distanceMax = 24,
+            volume = 0.48,
+        }
+    }
+    sound Esper_sandcoffin
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_sandcoffin.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.52,
+        }
+    }
+    sound Esper_crush
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_crush.wav,
+            distanceMin = 10,
+            distanceMax = 42,
+            volume = 0.6,
+        }
+    }
+    sound Esper_funnels
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_funnels.wav,
+            distanceMin = 6,
+            distanceMax = 28,
+            volume = 0.44,
+        }
+    }
+    sound Esper_funnelshot
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_funnelshot.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.34,
+        }
+    }
+    sound Esper_missiles
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_missiles.wav,
+            distanceMin = 14,
+            distanceMax = 56,
+            volume = 0.55,
+        }
+    }
+    sound Esper_missilego
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_missilego.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.34,
+        }
+    }
+    sound Esper_woodcast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_woodcast.wav,
+            distanceMin = 6,
+            distanceMax = 28,
+            volume = 0.46,
+        }
+    }
+    sound Esper_woodhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_woodhit.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.5,
+        }
+    }
+    sound Esper_starcast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_starcast.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.4,
+        }
+    }
+    sound Esper_goldcast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_goldcast.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.42,
+        }
+    }
+    sound Esper_goldhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_goldhit.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.5,
+        }
+    }
+    sound Esper_crystalcast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_crystalcast.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.4,
+        }
+    }
+    sound Esper_crystalhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_crystalhit.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.46,
+        }
+    }
+    sound Esper_chaoscast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_chaoscast.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.46,
+        }
+    }
+    sound Esper_chaoshit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_chaoshit.wav,
+            distanceMin = 12,
+            distanceMax = 50,
+            volume = 0.6,
+        }
+    }
+    sound Esper_bonecast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_bonecast.wav,
+            distanceMin = 6,
+            distanceMax = 28,
+            volume = 0.46,
+        }
+    }
+    sound Esper_bonehit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_bonehit.wav,
+            distanceMin = 8,
+            distanceMax = 32,
+            volume = 0.5,
+        }
+    }
+    sound Esper_sandcast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_sandcast.wav,
+            distanceMin = 6,
+            distanceMax = 28,
+            volume = 0.42,
+        }
+    }
+    sound Esper_sandhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_sandhit.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.52,
+        }
+    }
+    sound Esper_acidcast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_acidcast.wav,
+            distanceMin = 6,
+            distanceMax = 28,
+            volume = 0.4,
+        }
+    }
+    sound Esper_acidhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_acidhit.wav,
+            distanceMin = 8,
+            distanceMax = 32,
+            volume = 0.46,
+        }
+    }
+    sound Esper_voidcast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_voidcast.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.5,
+        }
+    }
+    sound Esper_voidhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_voidhit.wav,
+            distanceMin = 12,
+            distanceMax = 50,
+            volume = 0.62,
+        }
+    }
+    sound Esper_soulcast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_soulcast.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.42,
+        }
+    }
+    sound Esper_soulhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_soulhit.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.48,
+        }
+    }
+    sound Esper_plasmacast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_plasmacast.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.44,
+        }
+    }
+    sound Esper_plasmahit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_plasmahit.wav,
+            distanceMin = 10,
+            distanceMax = 46,
+            volume = 0.58,
+        }
+    }
+    sound Esper_magnetcast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_magnetcast.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.46,
+        }
+    }
+    sound Esper_mooncast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_mooncast.wav,
+            distanceMin = 6,
+            distanceMax = 30,
+            volume = 0.4,
+        }
+    }
+    sound Esper_moonhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_moonhit.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.46,
+        }
+    }
+    sound Esper_spacecast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_spacecast.wav,
+            distanceMin = 8,
+            distanceMax = 32,
+            volume = 0.46,
+        }
+    }
+    sound Esper_spacehit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_spacehit.wav,
+            distanceMin = 10,
+            distanceMax = 40,
+            volume = 0.54,
+        }
+    }
+    sound Esper_gravitycast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_gravitycast.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.52,
+        }
+    }
+    sound Esper_gravityhit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_gravityhit.wav,
+            distanceMin = 14,
+            distanceMax = 56,
+            volume = 0.66,
+        }
+    }
+    sound Esper_hellcast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_hellcast.wav,
+            distanceMin = 8,
+            distanceMax = 36,
+            volume = 0.52,
+        }
+    }
+    sound Esper_holyfirecast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_holyfirecast.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.46,
+        }
+    }
+    sound Esper_lavacast
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_lavacast.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.5,
+        }
+    }
+    sound Esper_lavahit
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_lavahit.wav,
+            distanceMin = 14,
+            distanceMax = 56,
+            volume = 0.64,
+        }
+    }
+    sound Esper_scroll
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_scroll.wav,
+            distanceMin = 5,
+            distanceMax = 22,
+            volume = 0.55,
+        }
+    }
+    sound Esper_scrollburn
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_scrollburn.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.55,
+        }
+    }
+    sound Esper_awaken1
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_awaken1.wav,
+            distanceMin = 12,
+            distanceMax = 48,
+            volume = 0.6,
+        }
+    }
+    sound Esper_awaken2
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_awaken2.wav,
+            distanceMin = 20,
+            distanceMax = 80,
+            volume = 0.72,
+        }
+    }
+    sound Esper_wash
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_wash.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.55,
+        }
+    }
+    sound Esper_washok
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_washok.wav,
+            distanceMin = 8,
+            distanceMax = 34,
+            volume = 0.55,
+        }
+    }
+    sound Esper_washdie
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_washdie.wav,
+            distanceMin = 14,
+            distanceMax = 56,
+            volume = 0.7,
+        }
+    }
+    sound Esper_whisper
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_whisper.wav,
+            distanceMin = 5,
+            distanceMax = 22,
+            volume = 0.42,
+        }
+    }
+    sound Esper_hold
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_hold.wav,
+            distanceMin = 6,
+            distanceMax = 24,
+            volume = 0.3,
+        }
+    }
+    sound Esper_holdfull
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_holdfull.wav,
+            distanceMin = 8,
+            distanceMax = 30,
+            volume = 0.42,
+        }
+    }
+    sound Esper_backlash
+    {
+        category = Item,
+        clip
+        {
+            file = media/sound/esper_backlash.wav,
+            distanceMin = 10,
+            distanceMax = 40,
+            volume = 0.62,
+        }
+    }
+}

@@ -1,0 +1,8 @@
+name=Quickbar (keys 1-0)
+id=EndTrainerBar
+poster=poster.png
+icon=icon.png
+author=End
+category=interface
+description=Ten slots at the bottom center of the screen, used with the keys 1 to 0, four pages. Weapons, food, bandages and power skills fit in. The three mods belong together, ticking one ticks them all. Every player can use the quickbar.
+modversion=1.4

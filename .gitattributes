@@ -1,0 +1,2 @@
+# every player needs byte-identical files, so git must never change line endings
+* -text

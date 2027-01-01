@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animNode>
+	<m_Name>Esp_kick_c</m_Name>
+	<m_AnimName>Bob_Esp_kick_c</m_AnimName>
+	<m_Looped>true</m_Looped>
+	<m_BlendTime>0.14</m_BlendTime>
+	<m_BlendOutTime>0.10</m_BlendOutTime>
+	<m_EarlyTransitionOut>true</m_EarlyTransitionOut>
+	<m_SpeedScale>EspSpeed</m_SpeedScale>
+	<m_SyncTrackingEnabled>false</m_SyncTrackingEnabled>
+	<m_Conditions x_name="0589d23d-9a76-40fb-acb7-b4e0b9e750a2">
+		<m_Name>emote</m_Name>
+		<m_Type>STRING</m_Type>
+		<m_Value>Esp_kick_c</m_Value>
+	</m_Conditions>
+	<m_Conditions x_name="be7ea183-8c27-4215-ab6a-bf10b745720e">
+		<m_Name>EspUpper</m_Name>
+		<m_Type>BOOL</m_Type>
+		<m_Value>false</m_Value>
+	</m_Conditions>
+	<m_SubStateBoneWeights>
+		<boneName>Dummy01</boneName>
+	</m_SubStateBoneWeights>
+</animNode>
