@@ -425,8 +425,26 @@ end
 -- =====================================================================
 -- \229\173\152\230\170\148\230\150\135\228\187\182
 -- =====================================================================
-local function fileName(uid) return "et_npc_" .. uid .. ".bin" end
-local function filePath(uid) return getCurrentSaveName() .. getFileSeparator() .. fileName(uid) end
+-- 42.23 \232\181\183\239\188\140\230\168\161\231\181\132\229\143\170\232\131\189\229\156\168\232\135\170\229\183\177\231\154\132\230\150\135\228\187\182\229\164\190\232\163\161\232\174\128\229\175\171\239\188\136Zomboid\mod_storage\endtrainerbar\239\188\137\239\188\140\228\184\141\232\131\189\229\134\141\229\175\171\233\128\178\229\173\152\230\170\148\230\150\135\228\187\182\229\164\190\239\188\154\230\175\143\229\128\139\229\173\152\230\170\148\229\156\168\232\163\161\233\157\162\229\144\132\230\156\137\228\184\128\229\128\139\229\176\143\230\150\135\228\187\182\229\164\190
+local function fileName(uid)
+    local s = string.gsub(tostring(getCurrentSaveName()), "\\", "/")
+    local a, b = string.match(s, "([^/]+)/([^/]+)/*$")
+    return "npc/" .. (a or "x") .. "/" .. (b or "x") .. "/et_npc_" .. uid .. ".bin"
+end
+local function saveTo(n, uid)
+    local out = getModStorage():dataOutput(fileName(uid))
+    if not out then error("no file " .. fileName(uid)) end
+    local ok, err = pcall(n.save, n, out)
+    out:close()
+    if not ok then error(err) end
+end
+local function loadFrom(n, uid)
+    local inp = getModStorage():dataInput(fileName(uid))
+    if not inp then error("no file " .. fileName(uid)) end
+    local ok, err = pcall(n.load, n, inp)
+    inp:close()
+    if not ok then error(err) end
+end
 
 -- \228\189\141\231\189\174\227\128\129\229\174\136\232\161\155\233\187\158\233\154\168\230\153\130\232\168\152\233\128\178\229\144\141\229\150\174\239\188\154\233\128\128\229\135\186\230\153\130\233\129\138\230\136\178\229\133\136\229\173\152\228\184\187\232\167\146\239\188\136\229\144\141\229\150\174\229\156\168\232\163\161\233\157\162\239\188\137\239\188\140\228\185\139\229\190\140\230\137\141\233\128\154\231\159\165\230\136\145\229\128\145\229\173\152\233\154\138\229\147\161\239\188\140\233\130\163\230\153\130\229\134\141\232\168\152\229\176\177\230\153\154\228\186\134
 function NPC.rememberPos(o)
@@ -443,7 +461,7 @@ end
 function NPC.saveBody(o)
     local n, f = o.z, o.f
     if not n or n:isDead() then return false end
-    local ok, err = pcall(n.save, n, filePath(f.uid))
+    local ok, err = pcall(saveTo, n, f.uid)
     if not ok then print(_L("[EndTrainer] \228\191\157\229\173\152 ", 1847) .. tostring(f.name) .. ": " .. tostring(err)); return false end
     f.saved = true
     NPC.rememberPos(o)
@@ -466,8 +484,8 @@ function NPC.apply(o)
     local n, f = o.z, o.f
     if not n or n:isDead() then return end
     o.hostile = f.role == "bandit"
-    n:setGodMod(f.invul == true, true)
-    n:setInvisible(f.zTarget == false, true)
+    n:setInvulnerable(f.invul == true)
+    n:setInvisible(f.zTarget == false)
     if o.skill ~= f.skill then NPC.setSkills(n, f.skill); o.skill = f.skill end
     f.bodySkill = f.skill                        -- \232\186\171\233\171\148\231\143\190\229\156\168\230\152\175\230\140\137\229\185\190\231\180\154\231\183\180\231\154\132\239\188\136\228\186\186\228\184\141\229\156\168\230\153\130\230\148\185\228\186\134\231\173\137\231\180\154\239\188\140\229\155\158\228\190\134\230\137\141\231\156\139\229\190\151\229\135\186\228\190\134\239\188\137
     NPC.setName(n, f.name)
@@ -521,8 +539,8 @@ function NPC.spawn(player, f, x, y, z)
     local n, loaded = nil, false
     local ok, err = pcall(function()
         n = newBody(f, x, y, z)
-        if f.saved and checkSaveFileExists(fileName(f.uid)) then
-            local okL, errL = pcall(n.load, n, filePath(f.uid))
+        if f.saved and getModStorage():exists(fileName(f.uid)) then
+            local okL, errL = pcall(loadFrom, n, f.uid)
             restoreMe()
             if okL then
                 loaded = true
@@ -674,27 +692,6 @@ local function guardDeath()
     Events.OnPlayerDeath.Add(function(pl) if pl == NPC.me then NPC.meDead = pl end end)
 end
 Events.OnGameStart.Add(guardDeath)
-
--- \229\142\159\231\137\136\231\154\132\230\175\155\231\151\133\239\188\154\231\169\191\232\145\151\232\131\189\229\138\160\229\191\171\230\143\155\229\189\136\229\140\163\231\154\132\230\136\176\232\161\147\232\131\140\229\191\131\227\128\129\229\141\187\231\181\166\233\156\176\229\189\136\230\167\141\230\136\150\230\160\147\229\139\149\230\173\165\230\167\141\232\163\157\229\189\136\230\153\130\239\188\140\229\142\159\231\137\136\229\142\187\230\159\165\228\184\128\230\162\157\230\178\146\230\136\180\231\154\132\229\189\136\232\151\165\229\184\182\239\188\140\229\160\177\233\140\175\239\188\140\230\167\141\229\176\177\232\163\157\228\184\141\228\184\138\228\186\134\227\128\130
--- \233\154\138\229\147\161\229\146\140\228\189\160\233\131\189\230\156\131\231\162\176\229\136\176\227\128\130\233\128\153\231\168\174\230\131\133\230\179\129\231\155\180\230\142\165\230\140\137\227\128\140\230\178\146\230\156\137\229\138\160\230\136\144\227\128\141\231\174\151
-if ISReloadWeaponAction and not ET._reloadSpeed0 then
-    ET._reloadSpeed0 = ISReloadWeaponAction.setReloadSpeed
-    ISReloadWeaponAction.setReloadSpeed = function(c, rack)
-        local gun = c:getPrimaryHandItem()
-        if gun and instanceof(gun, "HandWeapon") and not c:getWornItem(ItemBodyLocation.AMMO_STRAP) then
-            local shell = gun:getAmmoType() == AmmoType.SHOTGUN_SHELLS
-            local tag = shell and ItemTag.RELOAD_FAST_SHELLS or ItemTag.RELOAD_FAST_BULLETS
-            if (shell or not gun:getMagazineType()) and not c:hasEquippedTag(tag) and not c:hasWornTag(tag) then
-                local lv = c:getPerkLevel(Perks.Reloading)
-                local s = rack and 0.8 + lv * 0.04 or 0.8 + lv * 0.10 - c:getMoodles():getMoodleLevel(MoodleType.PANIC) * 0.05
-                if c:getVehicle() and c:getVehicle():getDriver() == c then s = s * 0.8 end
-                c:setVariable("ReloadSpeed", s)
-                return
-            end
-        end
-        return ET._reloadSpeed0(c, rack)
-    end
-end
 
 local function driveOne(o, t)
     local n, me = o.z, NPC.me

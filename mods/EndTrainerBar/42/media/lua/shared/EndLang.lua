@@ -10,9 +10,12 @@ local function firstLine(r)
     s = s and string.upper((string.gsub(s, "%s", ""))) or nil
     return (s == "EN" or s == "CN") and s or nil
 end
-function E.own() local ok, v = pcall(function() return firstLine(getFileReader("EndLang.txt", false)) end) return ok and v or nil end
+-- Since 42.23 every mod keeps its files in a folder of its own (Zomboid/mod_storage/endtrainerbar). Reading still finds older files in Zomboid/Lua.
+function E.reader(name) if getModStorage then return getModStorage():reader(name) end return getFileReader(name, false) end
+function E.writer(name) if getModStorage then return getModStorage():writer(name) end return getFileWriter(name, true, false) end
+function E.own() local ok, v = pcall(function() return firstLine(E.reader("EndLang.txt")) end) return ok and v or nil end
 function E.package()
-    for _, m in ipairs({ "EndTrainer", "EndEsper", "EndTrainerBar" }) do
+    for _, m in ipairs({ "EndTrainerBar", "EndEsper" }) do
         local ok, v = pcall(function() return firstLine(getModFileReader(m, "lang.txt", false)) end)
         if ok and v then return v end
     end
@@ -26,7 +29,8 @@ if E.id == "CN" and not E.canCN then E.id = "EN" end
 function E.use(id) E.en = id == "EN" and E.EN or nil end
 -- the choice of the player: "EN", "CN" or nil = automatic; works after a restart
 function E.choose(id)
-    local w = getFileWriter("EndLang.txt", true, false)
+    local w = E.writer("EndLang.txt")
+    if not w then return end
     w:write(id or "AUTO"); w:close()
     E.next = id or E.package() or (E.canCN and "CN" or "EN")
 end

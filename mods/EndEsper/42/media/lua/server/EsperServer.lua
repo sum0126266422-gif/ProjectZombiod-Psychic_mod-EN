@@ -624,6 +624,30 @@ function H.give(p, a)
     end
     reply(p, "given", { n = n })
 end
+-- \230\156\141\228\184\187\230\138\138\229\141\183\232\187\184\227\128\129\232\151\165\229\138\145\231\155\180\230\142\165\230\148\190\233\128\178\229\136\165\228\186\186\231\154\132\232\131\140\229\140\133
+function H.gift(p, a)
+    if not boss(p) then return end
+    local l, who, n, to = getOnlinePlayers(), {}, 0, tonumber(a.to)
+    for i = 0, l:size() - 1 do local q = l:get(i); if q ~= p and not q:isDead() and (a.to == "all" or q:getOnlineID() == to) then who[#who + 1] = q end end
+    for _, q in ipairs(who) do
+        local inv, c, name = q:getInventory(), 0, nil
+        for _, r in pairs(a.l or {}) do
+            if tostring(r[1]):find("^Base%.Esper") then
+                for _ = 1, min(50, tonumber(r[2]) or 1) do
+                    local it = instanceItem(r[1])
+                    if it then
+                        if type(r[3]) == "table" then for k, v in pairs(r[3]) do it:getModData()[k] = v end end
+                        if r[4] then it:setName(r[4]) end
+                        inv:AddItem(it); sendAddItemToContainer(inv, it); c = c + 1; name = name or r[1]
+                    end
+                end
+            end
+        end
+        if c > 0 then reply(q, "gift", { n = c, id = name }) end
+        n = n + c
+    end
+    reply(p, "gave", { n = n, who = #who, name = who[1] and who[1]:getUsername() })
+end
 -- \230\137\139\232\163\161\231\154\132\230\167\141\239\188\154\231\132\161\233\153\144\229\173\144\229\189\136\227\128\129\231\156\129\229\173\144\229\189\136
 function H.ammo(p, a)
     local w = p:getPrimaryHandItem()
@@ -657,12 +681,12 @@ end
 function H.cast(p, a) if may(p) then a.who = p:getOnlineID(); others(p, "cast", a, 80) end end
 function H.hurt(p, a) if may(p) then others(p, "hurt", a, 120) end end
 -- \230\156\141\228\184\187\231\154\132\232\168\173\231\189\174\239\188\136\230\142\137\232\144\189\233\150\139\233\151\156\227\128\129\230\166\130\231\142\135\239\188\137\229\173\152\229\156\168\230\156\141\229\139\153\229\153\168
-function H.conf(p, a) if boss(p) then local g = ModData.getOrCreate("EsperSrv"); for _, k in ipairs({ "noPotion", "noScroll", "potAll", "awkAll", "washF", "potLuck", "scrLuck", "noPvp" }) do g[k] = a[k] end end end
+function H.conf(p, a) if boss(p) then local g = ModData.getOrCreate("EsperSrv"); for _, k in ipairs({ "noPotion", "scrOn", "potAll", "awkAll", "washF", "potLuck", "scrLuck", "noPvp" }) do g[k] = a[k] end end end
 function H.hello(p) reply(p, "hello", { boss = boss(p) }) end
 function H.time(p, a) if boss(p) then getGameTime():setTimeOfDay(max(0, min(23.99, tonumber(a.h) or 12))) end end
 
 -- =====================================================================
--- \233\135\142\229\164\150\230\142\137\232\144\189\239\188\154\229\146\140\229\150\174\230\169\159\228\184\128\230\168\163\239\188\140\229\143\170\230\156\137 F \231\180\154\231\154\132\232\151\165\229\138\145\229\146\140\232\166\186\233\134\146\229\141\183\232\187\184
+-- \233\135\142\229\164\150\230\142\137\232\144\189\239\188\154\232\151\165\229\138\145\229\146\140\229\150\174\230\169\159\228\184\128\230\168\163\239\188\140\229\143\170\230\156\137 F \231\180\154\227\128\130\229\141\183\232\187\184\233\187\152\232\170\141\230\178\146\230\156\137\239\188\140\229\143\170\230\156\137\230\156\141\228\184\187\231\148\168\228\191\174\230\148\185\229\153\168\231\181\166\239\188\136\228\187\150\229\143\175\228\187\165\229\156\168\232\168\173\231\189\174\232\163\161\230\137\147\233\150\139\239\188\137
 -- =====================================================================
 local PT, SC = {}, {}
 do
@@ -712,7 +736,7 @@ local onFill = guard(_L("\230\142\137\232\144\189", 4003), function(room, kind, 
         local s = r < 45 and 1 or r < 85 and 2 or 3
         drop(box, "Base.EsperPotion" .. KEYS[t], nameOf(t, s, _L("\229\188\183\229\140\150\232\151\165\229\138\145", 5903)), s)
     end
-    if not g.noScroll and random(0, 1) < SC.odds(room, kind) * (g.scrLuck or 1) then
+    if g.scrOn and random(0, 1) < SC.odds(room, kind) * (g.scrLuck or 1) then
         local k = ZombRand(2) == 0 and "A" or "W"
         local t = (k == "A" and not g.awkAll or k == "W" and g.washF) and 1 or pick()
         drop(box, "Base.EsperScroll" .. k .. KEYS[t], nameOf(t, nil, k == "A" and _L("\232\166\186\233\134\146\229\141\183\232\187\184", 3718) or _L("\230\184\133\230\180\151\229\141\183\232\187\184", 3719)))

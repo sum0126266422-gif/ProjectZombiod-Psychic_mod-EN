@@ -1,8 +1,12 @@
 # Install instructions for AI agents
 
-You were asked to install three Project Zomboid (Build 42) mods from this repository: `EndEsper` (superpowers), `EndTrainer` (End-key trainer) and `EndTrainerBar` (quickbar). They belong together, always install all three. Answer the person in their own language. This package shows English texts; the Chinese package is https://github.com/sum0126266422-gif/ProjectZombiod-Psychic_mod-CN (same script files, both can play together).
+You were asked to install Project Zomboid (Build 42) mods from this repository: `EndEsper` (superpowers) and `EndTrainerBar` (quickbar). These two belong together, always install both. Answer the person in their own language.
 
-The installer only writes inside the person's `Zomboid` folder, needs no administrator rights and deletes nothing: an older copy of the three mods is moved to `Zomboid/mods-backup`. Read `install.ps1` or `install.sh` before running it, they are short.
+There is a third mod, `EndTrainer` (End-key trainer). Install it only when the person asks for the trainer or says that they own the server: add `-All` (Windows) or `--all` (Linux, macOS) to the installer. Players who join a friend do not need it, and by default the installer leaves it out.
+
+This package shows English texts; the Chinese package is https://github.com/sum0126266422-gif/ProjectZombiod-Psychic_mod-CN (same script files, both can play together).
+
+The installer only writes inside the person's `Zomboid` folder, needs no administrator rights and deletes nothing: an older copy of the mods (version 1.4 and older always had all three) is moved to `Zomboid/mods-backup`. Read `install.ps1` or `install.sh` before running it, they are short.
 
 ## Steps
 
@@ -29,20 +33,21 @@ The installer only writes inside the person's `Zomboid` folder, needs no adminis
    git clone --depth 1 https://github.com/sum0126266422-gif/ProjectZombiod-Psychic_mod-EN /tmp/pz-psychic-mod && sh /tmp/pz-psychic-mod/install.sh
    ```
 
-   Options: `-NoEnable` / `--no-enable` (do not tick the mods for new games), `-Uninstall` / `--uninstall`, `-Zomboid "D:\path\Zomboid"` / `ZOMBOID=/path` (the folder is somewhere else, for example when the game runs with `-cachedir`).
-3. **Check the result.** The installer prints `installed EndTrainer …`, `installed EndTrainerBar …`, `installed EndEsper …` and `… files checked`. These three files must exist: `%USERPROFILE%\Zomboid\mods\EndTrainer\42\mod.info`, `…\EndTrainerBar\42\mod.info`, `…\EndEsper\42\mod.info`. There must be no second copy of these mods in `Zomboid\mods`.
+   Options: `-All` / `--all` (the trainer as well), `-NoEnable` / `--no-enable` (do not tick the mods for new games), `-Uninstall` / `--uninstall`, `-Zomboid "D:\path\Zomboid"` / `ZOMBOID=/path` (the folder is somewhere else, for example when the game runs with `-cachedir`).
+3. **Check the result.** The installer prints `installed EndTrainerBar …`, `installed EndEsper …` and `… files checked`. These files must exist: `%USERPROFILE%\Zomboid\mods\EndTrainerBar\42\mod.info` and `…\EndEsper\42\mod.info`, with `-All` also `…\EndTrainer\42\mod.info`. There must be no second copy of these mods in `Zomboid\mods`.
 4. **Delete the temporary download** you made in step 2.
 5. **Tell the person** what to do next:
-   - New single-player game: the mods are already ticked. Existing save: choose the save, More..., Choose Mods..., tick Esper Powers (the other two follow).
-   - Joining a friend's server: just join, nothing has to be ticked.
-   - In the game: `;` powers window, hold `Z` `T` `G` `Y` to cast, `End` trainer, `1` to `0` quickbar.
+   - New single-player game: the mods are already ticked. Existing save: choose the save, More..., Choose Mods..., tick Esper Powers (the Quickbar follows).
+   - Joining a friend's server: just join, nothing has to be ticked. There, a power only comes from an Awakening Scroll that the server owner hands out.
+   - Hosting a server: its mod list gets `EndTrainerBar` and `EndEsper`, never `EndTrainer` (otherwise every friend would need it). The owner only installs `EndTrainer` on their own computer.
+   - In the game: `;` powers window, hold `Z` `T` `G` `Y` to cast, `1` to `0` quickbar, `End` trainer (if installed).
 
 ## If something goes wrong
 
 - `Folder not found: …\Zomboid`: the game was never started on this computer. Start it once, close it, run the installer again.
 - `… files are not the published ones`: the download is incomplete, or git changed line endings. Clone again, do not edit the files.
 - The server kicks the player with "Lua checksums do not match": the server owner and the player have different versions. Both must run the installer again.
-- The game version must be Build 42 (made for 42.22.2). These mods do not work on Build 41.
+- The game version must be Build 42 (made for 42.23.0). These mods do not work on Build 41.
 
 ## Please do not
 

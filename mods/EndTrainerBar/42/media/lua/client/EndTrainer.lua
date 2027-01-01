@@ -268,9 +268,6 @@ local function grantCap(player, capName)
     end)
 end
 
--- \228\184\138\229\184\157\230\168\161\229\188\143 / \233\154\177\232\186\171 / \231\169\191\231\137\134 \229\143\166\230\156\137\227\128\140\229\188\183\229\136\182\227\128\141\231\137\136\230\156\172\239\188\136\231\172\172\228\186\140\229\128\139\229\143\131\230\149\184 true\239\188\137
-local FORCED = { setGodMod = true, setInvisible = true, setNoClip = true }
-
 -- \229\133\183\233\171\148\230\149\136\230\158\156\229\156\168\229\190\140\233\157\162\229\174\154\231\190\169\239\188\136\232\166\129\231\148\168\229\136\176\232\183\159\231\143\173\233\131\168\229\136\134\231\154\132\229\135\189\230\149\184\239\188\137\239\188\154ET.CheatImpl[id] = { on = f, off = f }
 ET.CheatImpl = ET.CheatImpl or {}
 
@@ -308,7 +305,6 @@ local function clearLegacyCheats(player)
         if c.own and c.legacy then
             grantCap(player, c.cap)
             pcall(function() player[c.legacy](player, false) end)
-            if FORCED[c.legacy] then pcall(function() player[c.legacy](player, false, true) end) end
         end
     end
 end

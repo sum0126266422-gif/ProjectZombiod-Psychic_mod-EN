@@ -22,6 +22,31 @@ function ES.boss()
 end
 function ES.linked() if not conn then conn, bossT = true, -1 end end            -- \230\150\176\232\167\146\232\137\178\233\160\129\233\157\162\233\161\175\231\164\186\229\135\186\228\190\134\239\188\140\232\170\170\230\152\142\229\183\178\231\182\147\233\128\163\228\184\138\228\186\134
 function ES.send(cmd, a) local p = getSpecificPlayer(0); if p and isClient() then sendClientCommand(p, "Esper", cmd, a or {}) end end
+-- \230\156\141\228\184\187\230\138\138\229\141\183\232\187\184\227\128\129\232\151\165\229\138\145\231\155\180\230\142\165\230\148\190\233\128\178\229\136\165\228\186\186\231\154\132\232\131\140\229\140\133\227\128\130giftTo\239\188\1540 \232\135\170\229\183\177 / "all" \229\133\182\228\187\150\230\137\128\230\156\137\228\186\186 / \229\156\168\231\183\154\231\183\168\232\153\159
+ES.giftTo = 0
+function ES.friends()
+    local l, r, me = getOnlinePlayers(), {}, getSpecificPlayer(0)
+    if not l or not me then return r end
+    for i = 0, l:size() - 1 do local q = l:get(i); if q and q:getOnlineID() ~= me:getOnlineID() then r[#r + 1] = { id = q:getOnlineID(), name = q:getUsername() } end end
+    table.sort(r, function(a, b) return a.name < b.name end)
+    return r
+end
+-- \231\143\190\229\156\168\231\153\188\231\181\166\232\170\176\239\188\154\229\144\141\229\173\151\239\188\155\231\153\188\231\181\166\232\135\170\229\183\177\230\152\175 nil\227\128\130\233\130\163\229\128\139\228\186\186\232\181\176\228\186\134\229\176\177\232\174\138\229\155\158\232\135\170\229\183\177
+function ES.giftName()
+    if not ES.mp or ES.giftTo == 0 then return nil end
+    if ES.giftTo == "all" then return _L("\229\133\182\228\187\150\230\137\128\230\156\137\228\186\186", 5927) end
+    for _, q in ipairs(ES.friends()) do if q.id == ES.giftTo then return q.name end end
+    ES.giftTo = 0
+end
+-- items\239\188\154{ \231\137\169\229\147\129, \231\137\169\229\147\129, ... }\239\188\140\229\144\140\230\168\163\231\154\132\229\144\136\230\136\144\228\184\128\228\187\189
+function ES.gift(items)
+    local l = {}
+    for _, it in ipairs(items) do
+        local last, s = l[#l], it:getModData().espS
+        if last and last[1] == it:getFullType() and last[4] == it:getName() then last[2] = last[2] + 1 else l[#l + 1] = { it:getFullType(), 1, { espS = s }, it:getName() } end
+    end
+    ES.send("gift", { to = ES.giftTo, l = l })
+end
 -- \232\129\175\230\169\159\230\153\130\229\129\154\228\184\141\229\136\176\231\154\132\229\139\149\228\189\156\239\188\136\232\166\129\230\134\145\231\169\186\233\128\160\230\174\173\229\177\141\227\128\129\230\148\185\230\149\180\229\128\139\228\184\150\231\149\140\231\154\132\239\188\137
 ES.soloOnly = { raise = true, saveload = true }
 -- \229\173\152\230\170\148\239\188\154\232\129\175\230\169\159\230\153\130\232\135\170\229\183\177\231\154\132\230\149\184\230\147\154\232\166\129\228\184\187\229\139\149\229\130\179\231\181\166\230\156\141\229\139\153\229\153\168\230\137\141\230\156\131\228\191\157\229\173\152
@@ -41,7 +66,7 @@ function ES.netTick()
     local first = sigOld == nil
     sigOld = s
     p:transmitModData()
-    if ES.boss() then local g = ES.conf(); ES.send("conf", { noPotion = g.noPotion, noScroll = g.noScroll, potAll = g.potAll, awkAll = g.awkAll, washF = g.washF, potLuck = g.potLuck, scrLuck = g.scrLuck, noPvp = g.noPvp }) end
+    if ES.boss() then local g = ES.conf(); ES.send("conf", { noPotion = g.noPotion, scrOn = g.mpScroll, potAll = g.potAll, awkAll = g.awkAll, washF = g.washF, potLuck = g.potLuck, scrLuck = g.scrLuck, noPvp = g.noPvp }) end
     if first then ES.send("hello") end
 end
 -- \229\177\172\230\128\167\231\184\189\230\149\184\239\188\154\230\156\137\232\174\138\229\140\150\230\137\141\231\153\188
